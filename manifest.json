@@ -1,7 +1,7 @@
 {
   "name": "1LIVE Player",
   "short_name": "1LIVE",
-  "description": "1LIVE & 1LIVE DIGGI Radio Player mit Timeshift",
+  "description": "Radio Player mit Timeshift",
   "start_url": "/1live/1live-player.html",
   "scope": "/1live/",
   "display": "fullscreen",
